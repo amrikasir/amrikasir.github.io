@@ -1,140 +1,376 @@
 
-<!doctype html>
-<html lang="id">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-	<meta charset="utf-8" />
-	<meta name="robots" content="noindex, nofollow">
-	<meta name="viewport" content="width=device-width,initial-scale=1" />
-	<title>Al Amrikasir — Portfolio</title>
-	<meta name="description" content="Portfolio Amrikasir — web developer, gamer, biker." />
-	<link rel="icon" href="/assets/favicon.ico" />
-	<!-- Ganti atau hapus jika tidak pakai Tailwind -->
-	<link rel="stylesheet" href="/assets/index.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Amrikasir — Portfolio</title>
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="/assets/index.css" />
+  <!-- Google Fonts: Arimo & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome for clean icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Arimo', 'Inter', sans-serif;
+      background-color: #f3f4f6;
+      color: #2d3748;
+    }
+
+    /* Document Page Dimensions & Styles */
+    .a4-page {
+      width: 100%;
+      max-width: 850px;
+      min-height: 1100px;
+      background-color: #ffffff;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Print styles for exact output */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .a4-page {
+        box-shadow: none !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 2rem !important;
+      }
+      .page-break {
+        page-break-before: always;
+      }
+    }
+
+    /* Custom Timeline styling */
+    .timeline-container {
+      position: relative;
+    }
+    .timeline-container::before {
+      content: '';
+      position: absolute;
+      top: 12px;
+      bottom: 0;
+      left: 11px;
+      width: 2px;
+      background-color: #4a5568;
+    }
+    .timeline-node {
+      position: absolute;
+      left: 5px;
+      top: 6px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: #393E46;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 1px #4a5568;
+    }
+
+    /* Section Headers */
+    .section-title-left {
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: #1a202c;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title-right {
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #2d3748;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+  </style>
 </head>
-<body class="antialiased bg-gray-50 text-gray-900">
-	<header class="max-w-4xl mx-auto px-6 py-8">
-	<nav class="flex items-center justify-between">
-		<a href="/" class="text-xl font-semibold">Hello World</a>
-		<ul class="flex gap-4 text-sm">
-			<li><a href="/index.html#home" class="hover:underline">Home</a></li>
-			<li><a href="/index.html#about" class="hover:underline">Tentang</a></li>
-			<li><a href="/index.html#skills" class="hover:underline">Skill</a></li>
-			<li><a href="/index.html#projects" class="hover:underline">Project</a></li>
-			<li><a href="/screenshot">Gallery</a></li>
-			<li><a href="/index.html#contact" class="hover:underline">Kontak</a></li>
-		</ul>
-	</nav>
-</header>
+<body class="py-8 px-2 sm:px-4 flex flex-col items-center min-h-screen">
+  <!-- Main Resume Document Container (A4 layout) -->
+  <main class="a4-page rounded-sm p-6 sm:p-12 mx-auto flex flex-col transition-all">
 
-	<main class="max-w-4xl mx-auto px-6">
-		<section id="home" class="py-12">
-			<h1 class="text-4xl md:text-5xl font-bold">Halo, saya Al Amrikasir</h1>
-			<p class="mt-4 text-lg text-gray-700">
-				Menyukai dunia komputer dan digital dari tahun 2007, dan menjadi Web Developer dengan fokus pada bahasa program PHP, Saya suka menyelesaikan masalah dengan kode sederhana dan pragmatic.
-			</p>
-			<p class="mt-4 text-sm text-gray-600">Lokasi: Padang, Indonesia</p>
-		</section>
+    <!-- TOP HEADER -->
+    <section class="flex flex-col items-center text-center pb-8 border-b border-gray-200">
+      <!-- Candidate Name -->
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-widest text-gray-800 uppercase mb-2">
+        Al Amrikasir
+      </h1>
 
-		<section id="about" class="py-8 border-t border-gray-200">
-			<h2 class="text-2xl font-semibold">Tentang</h2>
-			<p class="mt-3 text-gray-700">
-				Dari 2016 menjadi Web Developer, saya bekerja sembari kuliah dan mengerjakan berbagai project web, mulai dari situs web untuk sekolah, pemerintah daerah, hingga aplikasi web untuk internal perusahaan.
-			</p>
-			<ul class="mt-4 space-y-2 text-sm text-gray-700">
-				<li><strong>Fokus:</strong> Back End Developer | Full Stack Web Programmer </li>
-				<li><strong>Pendekatan:</strong> Readable Clean code, SOLID principle</li>
-			</ul>
-		</section>
+      <!-- Contact Bar Header -->
+      <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-gray-600 font-medium">
+        <div class="flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-gray-500 text-xs"></i>
+          <span>Depok, 16514, Indonesia</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <i class="fa-solid fa-phone text-gray-500 text-xs"></i>
+          <a href="tel:+62-812-6104-8738" class="hover:underline font-semibold text-gray-800">+62-812-6104-8738</a>
+        </div>
+      </div>
+    </section>
 
-		<section id="skills" class="py-8 border-t border-gray-200">
-			<h2 class="text-2xl font-semibold">Bahasa & Teknologi</h2>
-			<div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
-				<div>
-					<h3 class="font-medium">Bahasa Pemrograman</h3>
-					<ul class="mt-2 text-gray-700">
-						<li>HTML 5 & CSS 3</li>
-						<li>PHP</li>
-						<li>Python</li>
-						<li>Java</li>
-						<li>C++</li>
-					</ul>
-				</div>
-				<div>
-					<h3 class="font-medium">Tools & Frameworks</h3>
-					<ul class="mt-2 text-gray-700">
-						<li>Eleventy (11ty)</li>
-						<li>Tailwind CSS</li>
-						<li>Alpine.js</li>
-						<li>Git, CI/CD</li>
-						<li>Laravel</li>
-						<li>CodeIgniter</li>
-					</ul>
-				</div>
-			</div>
-		</section>
+    <!-- CONTENT COLUMNS (Two column layout: 30% Left | 70% Right) -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-8 grow">
 
-		<section id="projects" class="py-8 border-t border-gray-200">
-			<h2 class="text-2xl font-semibold">Pengalaman Kerja</h2>
-			<p class="mt-2 text-sm text-gray-600">Pengalaman pekerjaan saya selama menjadi web developer — kuliah dan kerja</p>
+      <!-- LEFT COLUMN (30% -> ~4 cols out of 12) -->
+      <aside class="md:col-span-4 flex flex-col gap-6 text-center border-b md:border-b-0 md:border-r border-gray-200 pb-6 md:pb-0 md:pr-6">
 
-			<ul class="mt-6 space-y-4">
-				<li class="p-4 bg-white rounded shadow-sm">
-					<h3 class="font-medium">
-						CV. Andalas Lintas Data
-						<span class="text-xs text-gray-500"> Co-Founder | Web Developer </span>
-					</h3>
-					<p class="mt-1 text-gray-700 text-sm">Bertanggung jawab untuk membuat aplikasi web-based untuk beberapa instansi pemerintah di kota padang, seperti Aplikasi Pelayanan Satu Pintu, yang digunakan di beberapa kecamatan di kota padang. Termasuk juga aplikasi pencatatan penyakit masyarakat yang digunakan di Satpol-PP kota Padang</p>
-					<p class="mt-2 text-xs text-gray-500">Tech: PHP Codeigniter · Semantic UI · JQuery</p>
-				</li>
+        <!-- CONTACT SECTION -->
+        <section>
+          <h2 class="section-title-left">• CONTACT •</h2>
+          <ul class="text-xs space-y-2 text-gray-700 flex flex-col items-center">
+            <li class="flex items-center gap-2">
+              <i class="fa-regular fa-envelope text-gray-600"></i>
+              <a href="mailto:amrikasir@gmail.com" class="underline hover:text-gray-900 break-all">amrikasir@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fa-brands fa-github text-gray-700"></i>
+              <a href="https://github.com/amrikasir" target="_blank" rel="noopener" class="underline hover:text-gray-900">https://github.com/amrikasir</a>
+            </li>
+          </ul>
+        </section>
 
-				<li class="p-4 bg-white rounded shadow-sm">
-					<h3 class="font-medium">
-						PT. Menara Agung
-						<span class="text-xs text-gray-500"> IT Programmer </span>
-					</h3>
-					<p class="mt-1 text-gray-700 text-sm">Bertanggung jawab untuk mengembangkan dan melakukan maintenance aplikasi Dealer Manament System yang digunakan oleh seluruh Dealer Honda milik PT. Menara Agung, yang meliputi setengah Sumatera Barat. Termasuk didalam nya mengembangkan SMS gateway, API Service untuk Mobile Digital Sales Tools dan API Service untuk Virtual Exhibition System</p>
-					<p class="mt-2 text-xs text-gray-500">Tech: PHP Laravel · PHP Lumen · VueJS · JQuery · Semantic UI · Material</p>
-				</li>
+        <!-- IMPROVED SKILLS SECTION (Categorized in 2 Columns) -->
+        <section class="w-full">
+          <h2 class="section-title-left">• SKILLS •</h2>
 
-				<li class="p-4 bg-white rounded shadow-sm">
-					<h3 class="font-medium">
-						Freelance Apliaksi Sekolah
-						<span class="text-xs text-gray-500"> Web Developer </span>
-					</h3>
-					<p class="mt-1 text-gray-700 text-sm">
-						Mengembangkan Aplikasi Sistem Point Pelanggaran Siswa, berawal dari kebutuhan tugas kuliah untuk membuat aplikasi sederhana bagi sekolah tempat magang. Aplikasi ini terapkan dan membantu guru terutama guru BK dalam mendata pelanggaran siswa secara digital.
-					</p>
-					<p class="mt-2 text-xs text-gray-500">Tech: PHP Codeigniter · Bootstrap · JQuery</p>
-				</li>
+          <div class="grid grid-cols-2 gap-3 text-left px-1">
+            <!-- Category 1: Backend & Dev -->
+            <div class="space-y-1">
+              <h3 class="text-[11px] font-bold uppercase tracking-wider text-gray-800 border-b border-gray-300 pb-0.5 mb-1.5">
+                Backend & Dev
+              </h3>
+              <ul class="text-xs space-y-1 text-gray-700 font-medium">
+                
+                <li>PHP</li>
+                
+                <li>Laravel</li>
+                
+                <li>CodeIgniter</li>
+                
+                <li>Javascript</li>
+                
+                <li>Python</li>
+                
+                <li>C#</li>
+                
+                <li>HTML/CSS</li>
+                
+              </ul>
+            </div>
 
-				<li class="p-4 bg-white rounded shadow-sm">
-					<h3 class="font-medium">
-						Freelance Project CV. Andalan Lintas Utama
-						<span class="text-xs text-gray-500"> Web Aplikasi </span>
-					</h3>
-					<p class="mt-1 text-gray-700 text-sm">
-						Mengembangkan Aplikasi Parkir Berbasis Web untuk CV. Andalan Lintas Utama, aplikasi ini membantu petugas parkir dalam mencatat kendaraan masuk dan keluar secara digital, serta menghitung biaya parkir berdasarkan durasi parkir.
-					</p>
-					<p class="mt-1 text-gray-700 text-sm">
-						Aplikasi ini digunaan oleh Perumda PSM Kota Padang.
-					</p>
-					<p class="mt-2 text-xs text-gray-500">Tech: PHP Codeigniter · Bootstrap · JQuery</p>
-				</li>
-			</ul>
-		</section>
+            <!-- Category 2: Databases, Infrastructure & Tools -->
+            <div class="space-y-1">
+              <h3 class="text-[11px] font-bold uppercase tracking-wider text-gray-800 border-b border-gray-300 pb-0.5 mb-1.5">
+                Database & Ops
+              </h3>
+              <ul class="text-xs space-y-1 text-gray-700 font-medium">
+                
+                <li>MySQL</li>
+                
+                <li>PostgreSQL</li>
+                
+                <li>MS-SQL</li>
+                
+                <li>REST API</li>
+                
+                <li>Docker / LXC</li>
+                
+                <li>Git</li>
+                
+                <li>Linux / Win</li>
+                
+              </ul>
+            </div>
+          </div>
+        </section>
 
-		<section id="contact" class="py-8 border-t border-gray-200">
-			<h2 class="text-2xl font-semibold">Kontak</h2>
-			<p class="mt-3 text-gray-700">Tertarik bekerja sama atau ingin melihat kode? Hubungi saya:</p>
-			<ul class="mt-3 text-sm text-gray-700">
-				<li>Email: <a href="mailto:amrikasir@gmail.com" class="text-blue-600">amrikasir@gmail.com</a></li>
-				<li>GitHub: <a href="https://github.com/amrikasir" class="text-blue-600">github.com/amrikasir</a></li>
-			</ul>
-		</section>
-	</main>
+        <!-- LANGUAGES SECTION -->
+        <section class="w-full">
+          <h2 class="section-title-left">• LANGUAGES •</h2>
+          <div class="space-y-3 text-xs text-left max-w-[200px] mx-auto">
+            
+            <div>
+              <div class="flex justify-between font-semibold mb-1">
+                <span>Indonesia</span>
+                <span class="text-gray-500 text-[11px] font-normal">(Native)</span>
+              </div>
+              <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+                <div class="bg-[#393E46] h-full w-[100%]"></div>
+              </div>
+            </div>
+            
+            <div>
+              <div class="flex justify-between font-semibold mb-1">
+                <span>English</span>
+                <span class="text-gray-500 text-[11px] font-normal">(Basic Conversation)</span>
+              </div>
+              <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+                <div class="bg-[#393E46] h-full w-[35%]"></div>
+              </div>
+            </div>
+            
+          </div>
+        </section>
 
-	<footer class="max-w-4xl mx-auto px-6 py-8 text-sm text-gray-600 border-t border-gray-200">
+        <!-- INTERESTS SECTION -->
+        <section>
+          <h2 class="section-title-left">• INTERESTS •</h2>
+          <ul class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-700 font-medium max-w-[200px] mx-auto text-left pl-4">
+            
+            <li>Reading</li>
+            
+            <li>Gaming</li>
+            
+            <li>Riding</li>
+            
+            <li>Coding</li>
+            
+          </ul>
+        </section>
+
+      </aside>
+
+      <!-- RIGHT COLUMN (70% -> ~8 cols out of 12) -->
+      <section class="md:col-span-8 flex flex-col gap-6 timeline-container pl-6">
+
+        <!-- SUMMARY SECTION -->
+        <div class="relative pl-6">
+          <div class="timeline-node"></div>
+          <h2 class="section-title-right mb-2">
+            <i class="fa-regular fa-user text-xs"></i> SUMMARY
+          </h2>
+          <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">
+            Highly motivated Web Developer with 5+ years of experience in full-stack development, specializing in PHP frameworks like Laravel and CodeIgniter. Proven ability to design, develop, and maintain complex web applications, including HRIS systems, early warning systems, and dealer management systems. Skilled in database management (MySQL, PostgreSQL) and API development. Eager to leverage expertise in building robust, scalable solutions to contribute to the Company.
+          </p>
+        </div>
+
+        <!-- WORK EXPERIENCE SECTION -->
+        <div class="relative pl-6">
+          <div class="timeline-node"></div>
+          <h2 class="section-title-right mb-4">
+            <i class="fa-solid fa-briefcase text-xs"></i> WORK EXPERIENCE
+          </h2>
+
+          <div class="space-y-5 text-xs sm:text-sm text-gray-700">
+            
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                Web Developer, CV Andalas Lintas Utama, Padang, Indonesia
+              </h3>
+              <p class="text-gray-500 text-xs mb-1.5 font-medium">05/2026 – 10/2026</p>
+              <ul class="list-disc list-outside pl-4 space-y-1 text-gray-600 leading-relaxed">
+                
+                <li>Engineered a web-based Early Warning System utilizing Laravel as the base framework, complemented by AlpineJS and Tailwind for the frontend, Leaflet for map visualization, and MQTT as a message broker for real-time data reception from numerous sensors across West Sumatra.</li>
+                
+              </ul>
+            </div>
+            
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                Web Developer, PT. Intercom Mobilindo, Padang, Indonesia
+              </h3>
+              <p class="text-gray-500 text-xs mb-1.5 font-medium">11/2025 – 04/2026</p>
+              <ul class="list-disc list-outside pl-4 space-y-1 text-gray-600 leading-relaxed">
+                
+                <li>Contributed to the development of an internal HRIS Application for employees and the HD department, incorporating robust authentication, rate limiting, and social media login functionalities using Laravel and Livewire.</li>
+                
+                <li>Constructed a calendar module that functioned as the central reference system for attendance, payroll, and leave management.</li>
+                
+                <li>Architected a multi-level approval workflow for leave, overtime, attendance adjustments, and shift exchanges specifically for security personnel.</li>
+                
+                <li>Delivered application presentations and conducted user training sessions at the Head Office and various regional branches.</li>
+                
+              </ul>
+            </div>
+            
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                Programmer, Diskominfo Solok Selatan, Solok Selatan, Indonesia
+              </h3>
+              <p class="text-gray-500 text-xs mb-1.5 font-medium">11/2024 – 03/2025</p>
+              <ul class="list-disc list-outside pl-4 space-y-1 text-gray-600 leading-relaxed">
+                
+                <li>Spearheaded the initial development of the SiPandu, an integrated One-Stop Public Service Application for the DPMPTSP of South Solok Regency, leveraging Laravel and Livewire.</li>
+                
+              </ul>
+            </div>
+            
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                Web developer, PT. Menara Agung, Padang, Indonesia
+              </h3>
+              <p class="text-gray-500 text-xs mb-1.5 font-medium">06/2019 – 12/2022</p>
+              <ul class="list-disc list-outside pl-4 space-y-1 text-gray-600 leading-relaxed">
+                
+                <li>Maintained and enhanced the Dealer Management System (DMS) utilized across PT. Menara Agung&#39;s dealer network throughout West Sumatra, employing Laravel and JQuery.</li>
+                
+                <li>Created REST API services for digital mobile applications, serving sales and service administrators across various branches, using the Lumen Microframework.</li>
+                
+                <li>Implemented SMS Gateway services with Gammu to facilitate customer follow-ups and streamline dealer operations, utilizing CodeIgniter.</li>
+                
+              </ul>
+            </div>
+            
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                Web developer, CV. Andalas Lintas Data, Padang, Indonesia
+              </h3>
+              <p class="text-gray-500 text-xs mb-1.5 font-medium">06/2016 – 08/2018</p>
+              <ul class="list-disc list-outside pl-4 space-y-1 text-gray-600 leading-relaxed">
+                
+                <li>Designed and developed a Community Violation Management System for the Padang Civil Service Police Unit (Satpol PP) using CodeIgniter.</li>
+                
+                <li>Built an integrated public service system to support operations across three districts in Padang, utilizing Laravel.</li>
+                
+              </ul>
+            </div>
+            
+          </div>
+        </div>
+
+        <!-- EDUCATION SECTION -->
+        <div class="relative pl-6">
+          <div class="timeline-node"></div>
+          <h2 class="section-title-right mb-3">
+            <i class="fa-solid fa-graduation-cap text-xs"></i> EDUCATION
+          </h2>
+
+          <div class="text-xs sm:text-sm text-gray-700">
+            
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                STMIK AMK Jayanusa
+              </h3>
+              <p class="text-gray-700 font-medium">Bachelor Degree, System Information</p>
+              <p class="text-gray-500 text-xs">Padang, Indonesia • 2017 – 2023</p>
+            </div>
+            
+          </div>
+        </div>
+
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="max-w-4xl mx-auto px-6 py-8 text-sm text-gray-600 border-t border-gray-200">
 		<p>Amrikasir — Built with Eleventy (11ty) · Tailwind</p>
 	</footer>
+
 </body>
 </html>

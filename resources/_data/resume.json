@@ -1,0 +1,110 @@
+{
+  "name": "Al Amrikasir",
+  "title": "Web Developer",
+  "contact": {
+    "location": "Depok, 16514, Indonesia",
+    "phone": "+62-812-6104-8738",
+    "email": "amrikasir@gmail.com",
+    "github": "https://github.com/amrikasir"
+  },
+  "summary": "Highly motivated Web Developer with 5+ years of experience in full-stack development, specializing in PHP frameworks like Laravel and CodeIgniter. Proven ability to design, develop, and maintain complex web applications, including HRIS systems, early warning systems, and dealer management systems. Skilled in database management (MySQL, PostgreSQL) and API development. Eager to leverage expertise in building robust, scalable solutions to contribute to the Company.",
+  "skills": {
+    "backendDev": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter",
+      "Javascript",
+      "Python",
+      "C#",
+      "HTML/CSS"
+    ],
+    "databaseOps": [
+      "MySQL",
+      "PostgreSQL",
+      "MS-SQL",
+      "REST API",
+      "Docker / LXC",
+      "Git",
+      "Linux / Win"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Indonesia",
+      "level": "Native",
+      "percent": 100
+    },
+    {
+      "name": "English",
+      "level": "Basic Conversation",
+      "percent": 35
+    }
+  ],
+  "interests": [
+    "Reading",
+    "Gaming",
+    "Riding",
+    "Coding"
+  ],
+  "experience": [
+    {
+      "role": "Web Developer",
+      "company": "CV Andalas Lintas Utama",
+      "location": "Padang, Indonesia",
+      "period": "05/2026 – 10/2026",
+      "bullets": [
+        "Engineered a web-based Early Warning System utilizing Laravel as the base framework, complemented by AlpineJS and Tailwind for the frontend, Leaflet for map visualization, and MQTT as a message broker for real-time data reception from numerous sensors across West Sumatra."
+      ]
+    },
+    {
+      "role": "Web Developer",
+      "company": "PT. Intercom Mobilindo",
+      "location": "Padang, Indonesia",
+      "period": "11/2025 – 04/2026",
+      "bullets": [
+        "Contributed to the development of an internal HRIS Application for employees and the HD department, incorporating robust authentication, rate limiting, and social media login functionalities using Laravel and Livewire.",
+        "Constructed a calendar module that functioned as the central reference system for attendance, payroll, and leave management.",
+        "Architected a multi-level approval workflow for leave, overtime, attendance adjustments, and shift exchanges specifically for security personnel.",
+        "Delivered application presentations and conducted user training sessions at the Head Office and various regional branches."
+      ]
+    },
+    {
+      "role": "Programmer",
+      "company": "Diskominfo Solok Selatan",
+      "location": "Solok Selatan, Indonesia",
+      "period": "11/2024 – 03/2025",
+      "bullets": [
+        "Spearheaded the initial development of the SiPandu, an integrated One-Stop Public Service Application for the DPMPTSP of South Solok Regency, leveraging Laravel and Livewire."
+      ]
+    },
+    {
+      "role": "Web developer",
+      "company": "PT. Menara Agung",
+      "location": "Padang, Indonesia",
+      "period": "06/2019 – 12/2022",
+      "bullets": [
+        "Maintained and enhanced the Dealer Management System (DMS) utilized across PT. Menara Agung's dealer network throughout West Sumatra, employing Laravel and JQuery.",
+        "Created REST API services for digital mobile applications, serving sales and service administrators across various branches, using the Lumen Microframework.",
+        "Implemented SMS Gateway services with Gammu to facilitate customer follow-ups and streamline dealer operations, utilizing CodeIgniter."
+      ]
+    },
+    {
+      "role": "Web developer",
+      "company": "CV. Andalas Lintas Data",
+      "location": "Padang, Indonesia",
+      "period": "06/2016 – 08/2018",
+      "bullets": [
+        "Designed and developed a Community Violation Management System for the Padang Civil Service Police Unit (Satpol PP) using CodeIgniter.",
+        "Built an integrated public service system to support operations across three districts in Padang, utilizing Laravel."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "STMIK AMK Jayanusa",
+      "degree": "Bachelor Degree, System Information",
+      "location": "Padang, Indonesia",
+      "period": "2017 – 2023"
+    }
+  ]
+}
