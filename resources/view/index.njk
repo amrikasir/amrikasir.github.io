@@ -106,6 +106,7 @@ title: "Al Amrikasir — Resume"
   </style>
 </head>
 <body class="py-8 px-2 sm:px-4 flex flex-col items-center min-h-screen">
+	{% include 'lang.njk' %}
   <!-- Main Resume Document Container (A4 layout) -->
   <main class="a4-page rounded-sm p-6 sm:p-12 mx-auto flex flex-col transition-all">
 
@@ -113,18 +114,18 @@ title: "Al Amrikasir — Resume"
     <section class="flex flex-col items-center text-center pb-8 border-b border-gray-200">
       <!-- Candidate Name -->
       <h1 class="text-2xl sm:text-3xl font-extrabold tracking-widest text-gray-800 uppercase mb-2">
-        {{ resume.name }}
+        {{ en.resume.name }}
       </h1>
 
       <!-- Contact Bar Header -->
       <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-gray-600 font-medium">
         <div class="flex items-center gap-1.5">
           <i class="fa-solid fa-location-dot text-gray-500 text-xs"></i>
-          <span>{{ resume.contact.location }}</span>
+          <span>{{ en.resume.contact.location }}</span>
         </div>
         <div class="flex items-center gap-1.5">
           <i class="fa-solid fa-phone text-gray-500 text-xs"></i>
-          <a href="tel:{{ resume.contact.phone }}" class="hover:underline font-semibold text-gray-800">{{ resume.contact.phone }}</a>
+          <a href="tel:{{ en.resume.contact.phone }}" class="hover:underline font-semibold text-gray-800">{{ en.resume.contact.phone }}</a>
         </div>
       </div>
     </section>
@@ -141,11 +142,11 @@ title: "Al Amrikasir — Resume"
           <ul class="text-xs space-y-2 text-gray-700 flex flex-col items-center">
             <li class="flex items-center gap-2">
               <i class="fa-regular fa-envelope text-gray-600"></i>
-              <a href="mailto:{{ resume.contact.email }}" class="underline hover:text-gray-900 break-all">{{ resume.contact.email }}</a>
+              <a href="mailto:{{ en.resume.contact.email }}" class="underline hover:text-gray-900 break-all">{{ en.resume.contact.email }}</a>
             </li>
             <li class="flex items-center gap-2">
               <i class="fa-brands fa-github text-gray-700"></i>
-              <a href="{{ resume.contact.github }}" target="_blank" rel="noopener" class="underline hover:text-gray-900">{{ resume.contact.github }}</a>
+              <a href="{{ en.resume.contact.github }}" target="_blank" rel="noopener" class="underline hover:text-gray-900">{{ en.resume.contact.github }}</a>
             </li>
           </ul>
         </section>
@@ -161,7 +162,7 @@ title: "Al Amrikasir — Resume"
                 Backend & Dev
               </h3>
               <ul class="text-xs space-y-1 text-gray-700 font-medium">
-                {% for skill in resume.skills.backendDev %}
+                {% for skill in en.resume.skills.backendDev %}
                 <li>{{ skill }}</li>
                 {% endfor %}
               </ul>
@@ -173,7 +174,7 @@ title: "Al Amrikasir — Resume"
                 Database & Ops
               </h3>
               <ul class="text-xs space-y-1 text-gray-700 font-medium">
-                {% for skill in resume.skills.databaseOps %}
+                {% for skill in en.resume.skills.databaseOps %}
                 <li>{{ skill }}</li>
                 {% endfor %}
               </ul>
@@ -185,7 +186,7 @@ title: "Al Amrikasir — Resume"
         <section class="w-full">
           <h2 class="section-title-left">• LANGUAGES •</h2>
           <div class="space-y-3 text-xs text-left max-w-50 mx-auto">
-            {% for lang in resume.languages %}
+            {% for lang in en.resume.languages %}
             <div>
               <div class="flex justify-between font-semibold mb-1">
                 <span>{{ lang.name }}</span>
@@ -203,7 +204,7 @@ title: "Al Amrikasir — Resume"
         <section>
           <h2 class="section-title-left">• INTERESTS •</h2>
           <ul class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-700 font-medium max-w-50 mx-auto text-left pl-4">
-            {% for interest in resume.interests %}
+            {% for interest in en.resume.interests %}
             <li>{{ interest }}</li>
             {% endfor %}
           </ul>
@@ -221,7 +222,7 @@ title: "Al Amrikasir — Resume"
             <i class="fa-regular fa-user text-xs"></i> SUMMARY
           </h2>
           <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">
-            {{ resume.summary }}
+            {{ en.resume.summary }}
           </p>
         </div>
 
@@ -233,7 +234,7 @@ title: "Al Amrikasir — Resume"
           </h2>
 
           <div class="space-y-5 text-xs sm:text-sm text-gray-700">
-            {% for job in resume.experience %}
+            {% for job in en.resume.experience %}
             <div>
               <h3 class="font-bold text-gray-900 text-sm">
                 {{ job.role }}, {{ job.company }}, {{ job.location }}
@@ -257,7 +258,7 @@ title: "Al Amrikasir — Resume"
           </h2>
 
           <div class="text-xs sm:text-sm text-gray-700">
-            {% for edu in resume.education %}
+            {% for edu in en.resume.education %}
             <div>
               <h3 class="font-bold text-gray-900 text-sm">
                 {{ edu.institution }}

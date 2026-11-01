@@ -1,0 +1,282 @@
+---
+title: "Al Amrikasir — Daftar Riwayat Hidup"
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }}</title>
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="/assets/index.css" />
+  <!-- Google Fonts: Arimo & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome for clean icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Arimo', 'Inter', sans-serif;
+      background-color: #f3f4f6;
+      color: #2d3748;
+    }
+
+    /* Document Page Dimensions & Styles */
+    .a4-page {
+      width: 100%;
+      max-width: 850px;
+      min-height: 1100px;
+      background-color: #ffffff;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Print styles for exact output */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .a4-page {
+        box-shadow: none !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 2rem !important;
+      }
+      .page-break {
+        page-break-before: always;
+      }
+    }
+
+    /* Custom Timeline styling */
+    .timeline-container {
+      position: relative;
+    }
+    .pl-8 {
+      padding-left: calc(var(--spacing) * 8);
+    }
+    .timeline-container::before {
+      content: '';
+      position: absolute;
+      top: 12px;
+      bottom: 0;
+      left: 11px;
+      width: 2px;
+      background-color: #4a5568;
+    }
+    .timeline-node {
+      position: absolute;
+      left: 5px;
+      top: 6px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: #393E46;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 1px #4a5568;
+    }
+
+    /* Section Headers */
+    .section-title-left {
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: #1a202c;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title-right {
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #2d3748;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body class="py-8 px-2 sm:px-4 flex flex-col items-center min-h-screen">
+  <!-- Main Resume Document Container (A4 layout) -->
+  <main class="a4-page rounded-sm p-6 sm:p-12 mx-auto flex flex-col transition-all">
+
+    <!-- TOP HEADER -->
+    <section class="flex flex-col items-center text-center pb-8 border-b border-gray-200">
+      <!-- Candidate Name -->
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-widest text-gray-800 uppercase mb-2">
+        {{ resume.name }}
+      </h1>
+
+      <!-- Contact Bar Header -->
+      <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-gray-600 font-medium">
+        <div class="flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-gray-500 text-xs"></i>
+          <span>{{ resume.contact.location }}</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <i class="fa-solid fa-phone text-gray-500 text-xs"></i>
+          <a href="tel:{{ resume.contact.phone }}" class="hover:underline font-semibold text-gray-800">{{ resume.contact.phone }}</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENT COLUMNS (Two column layout: 30% Left | 70% Right) -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-8 grow">
+
+      <!-- LEFT COLUMN (30% -> ~4 cols out of 12) -->
+      <aside class="md:col-span-4 flex flex-col gap-6 text-center border-b md:border-b-0 border-gray-200 pb-6 md:pb-0 md:pr-6">
+
+        <!-- CONTACT SECTION -->
+        <section>
+          <h2 class="section-title-left">• CONTACT •</h2>
+          <ul class="text-xs space-y-2 text-gray-700 flex flex-col items-center">
+            <li class="flex items-center gap-2">
+              <i class="fa-regular fa-envelope text-gray-600"></i>
+              <a href="mailto:{{ resume.contact.email }}" class="underline hover:text-gray-900 break-all">{{ resume.contact.email }}</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fa-brands fa-github text-gray-700"></i>
+              <a href="{{ resume.contact.github }}" target="_blank" rel="noopener" class="underline hover:text-gray-900">{{ resume.contact.github }}</a>
+            </li>
+          </ul>
+        </section>
+
+        <!-- IMPROVED SKILLS SECTION (Categorized in 2 Columns) -->
+        <section class="w-full">
+          <h2 class="section-title-left">• SKILLS •</h2>
+
+          <div class="grid grid-cols-2 gap-3 text-left px-1">
+            <!-- Category 1: Backend & Dev -->
+            <div class="space-y-1">
+              <h3 class="text-[11px] font-bold uppercase tracking-wider text-gray-800 border-b border-gray-300 pb-0.5 mb-1.5">
+                Backend & Dev
+              </h3>
+              <ul class="text-xs space-y-1 text-gray-700 font-medium">
+                {% for skill in id.resume.skills.backendDev %}
+                <li>{{ skill }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+
+            <!-- Category 2: Databases, Infrastructure & Tools -->
+            <div class="space-y-1">
+              <h3 class="text-[11px] font-bold uppercase tracking-wider text-gray-800 border-b border-gray-300 pb-0.5 mb-1.5">
+                Database & Ops
+              </h3>
+              <ul class="text-xs space-y-1 text-gray-700 font-medium">
+                {% for skill in id.resume.skills.databaseOps %}
+                <li>{{ skill }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- LANGUAGES SECTION -->
+        <section class="w-full">
+          <h2 class="section-title-left">• LANGUAGES •</h2>
+          <div class="space-y-3 text-xs text-left max-w-50 mx-auto">
+            {% for lang in id.resume.languages %}
+            <div>
+              <div class="flex justify-between font-semibold mb-1">
+                <span>{{ lang.name }}</span>
+                <span class="text-gray-500 text-[11px] font-normal">({{ lang.level }})</span>
+              </div>
+              <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+                <div class="bg-[#393E46] h-full w-[{{ lang.percent }}%]"></div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </section>
+
+        <!-- INTERESTS SECTION -->
+        <section>
+          <h2 class="section-title-left">• INTERESTS •</h2>
+          <ul class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-700 font-medium max-w-50 mx-auto text-left pl-4">
+            {% for interest in id.resume.interests %}
+            <li>{{ interest }}</li>
+            {% endfor %}
+          </ul>
+        </section>
+
+      </aside>
+
+      <!-- RIGHT COLUMN (70% -> ~8 cols out of 12) -->
+      <section class="md:col-span-8 flex flex-col gap-6 timeline-container">
+
+        <!-- SUMMARY SECTION -->
+        <div class="relative pl-8">
+          <div class="timeline-node"></div>
+          <h2 class="section-title-right mb-2">
+            <i class="fa-regular fa-user text-xs"></i> SUMMARY
+          </h2>
+          <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">
+            {{ id.resume.summary }}
+          </p>
+        </div>
+
+        <!-- WORK EXPERIENCE SECTION -->
+        <div class="relative pl-8">
+          <div class="timeline-node"></div>
+          <h2 class="section-title-right mb-4">
+            <i class="fa-solid fa-briefcase text-xs"></i> WORK EXPERIENCE
+          </h2>
+
+          <div class="space-y-5 text-xs sm:text-sm text-gray-700">
+            {% for job in id.resume.experience %}
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                {{ job.role }}, {{ job.company }}, {{ job.location }}
+              </h3>
+              <p class="text-gray-500 text-xs mb-1.5 font-medium">{{ job.period }}</p>
+              <ul class="list-disc list-outside pl-4 space-y-1 text-gray-600 leading-relaxed">
+                {% for bullet in job.bullets %}
+                <li>{{ bullet }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <!-- EDUCATION SECTION -->
+        <div class="relative pl-8">
+          <div class="timeline-node"></div>
+          <h2 class="section-title-right mb-3">
+            <i class="fa-solid fa-graduation-cap text-xs"></i> EDUCATION
+          </h2>
+
+          <div class="text-xs sm:text-sm text-gray-700">
+            {% for edu in id.resume.education %}
+            <div>
+              <h3 class="font-bold text-gray-900 text-sm">
+                {{ edu.institution }}
+              </h3>
+              <p class="text-gray-700 font-medium">{{ edu.degree }}</p>
+              <p class="text-gray-500 text-xs">{{ edu.location }} • {{ edu.period }}</p>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="max-w-4xl mx-auto px-6 py-8 text-sm text-gray-600 border-t border-gray-200">
+		<p>Amrikasir — Built with Eleventy (11ty) · Tailwind</p>
+	</footer>
+
+</body>
+</html>

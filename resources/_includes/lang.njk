@@ -1,0 +1,7 @@
+<nav class="flex items-center justify-between">
+	<ul class="flex gap-4 text-sm">
+		{% for lang in languages %}
+			<li><a href="{{ lang.location }}" class="hover:underline">{{ lang.name }}</a></li>
+		{% endfor %}
+	</ul>
+</nav>

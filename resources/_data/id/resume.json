@@ -1,0 +1,110 @@
+{
+  "name": "Al Amrikasir",
+  "title": "Pengembang Web",
+  "contact": {
+    "location": "Depok, 16514, Indonesia",
+    "phone": "+62-812-6104-8738",
+    "email": "amrikasir@gmail.com",
+    "github": "https://github.com/amrikasir"
+  },
+  "summary": "Pengembang Web yang sangat termotivasi dengan pengalaman 5+ tahun dalam pengembangan full-stack, berspesialisasi dalam framework PHP seperti Laravel dan CodeIgniter. Terbukti mampu merancang, mengembangkan, dan memelihara aplikasi web yang kompleks, termasuk sistem HRIS, sistem peringatan dini, dan sistem manajemen dealer. Mahir dalam manajemen basis data (MySQL, PostgreSQL) dan pengembangan API. Bersemangat untuk memanfaatkan keahlian dalam membangun solusi yang kuat dan dapat diskalakan untuk berkontribusi pada Perusahaan.",
+  "skills": {
+    "backendDev": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter",
+      "Javascript",
+      "Python",
+      "C#",
+      "HTML/CSS"
+    ],
+    "databaseOps": [
+      "MySQL",
+      "PostgreSQL",
+      "MS-SQL",
+      "REST API",
+      "Docker / LXC",
+      "Git",
+      "Linux / Win"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Indonesia",
+      "level": "Bahasa Ibu",
+      "percent": 100
+    },
+    {
+      "name": "Bahasa Inggris",
+      "level": "Percakapan Dasar",
+      "percent": 35
+    }
+  ],
+  "interests": [
+    "Membaca",
+    "Bermain Game",
+    "Berkendara",
+    "Pemrograman"
+  ],
+  "experience": [
+    {
+      "role": "Pengembang Web",
+      "company": "CV Andalas Lintas Utama",
+      "location": "Padang, Indonesia",
+      "period": "05/2026 – 10/2026",
+      "bullets": [
+        "Merancang Sistem Peringatan Dini (Early Warning System) berbasis web menggunakan Laravel sebagai framework utama, dilengkapi dengan AlpineJS dan Tailwind untuk frontend, Leaflet untuk visualisasi peta, serta MQTT sebagai message broker untuk penerimaan data secara real-time dari berbagai sensor di seluruh Sumatera Barat."
+      ]
+    },
+    {
+      "role": "Pengembang Web",
+      "company": "PT. Intercom Mobilindo",
+      "location": "Padang, Indonesia",
+      "period": "11/2025 – 04/2026",
+      "bullets": [
+        "Berkontribusi dalam pengembangan Aplikasi HRIS internal untuk karyawan dan departemen HD, yang mencakup autentikasi yang kuat, pembatasan tingkat akses (rate limiting), dan fungsionalitas login media sosial menggunakan Laravel dan Livewire.",
+        "Membangun modul kalender yang berfungsi sebagai sistem referensi pusat untuk manajemen absensi, penggajian (payroll), dan cuti.",
+        "Merancang alur kerja persetujuan multi-tingkat untuk cuti, lembur, penyesuaian absensi, dan pertukaran shift khusus untuk personel keamanan.",
+        "Menyampaikan presentasi aplikasi dan memimpin sesi pelatihan pengguna di Kantor Pusat serta berbagai cabang regional."
+      ]
+    },
+    {
+      "role": "Programmer",
+      "company": "Diskominfo Solok Selatan",
+      "location": "Solok Selatan, Indonesia",
+      "period": "11/2024 – 03/2025",
+      "bullets": [
+        "Memimpin pengembangan awal SiPandu, yaitu Aplikasi Layanan Publik Terpadu Satu Pintu untuk DPMPTSP Kabupaten Solok Selatan, dengan memanfaatkan Laravel dan Livewire."
+      ]
+    },
+    {
+      "role": "Pengembang Web",
+      "company": "PT. Menara Agung",
+      "location": "Padang, Indonesia",
+      "period": "06/2019 – 12/2022",
+      "bullets": [
+        "Memelihara dan menyempurnakan Sistem Manajemen Dealer (Dealer Management System/DMS) yang digunakan di seluruh jaringan dealer PT. Menara Agung di Sumatera Barat, menggunakan Laravel dan JQuery.",
+        "Membuat layanan REST API untuk aplikasi seluler digital yang melayani administrator penjualan dan servis di berbagai cabang, menggunakan Lumen Microframework.",
+        "Mengimplementasikan layanan SMS Gateway dengan Gammu untuk memfasilitasi tindak lanjut pelanggan dan merampingkan operasional dealer, menggunakan CodeIgniter."
+      ]
+    },
+    {
+      "role": "Pengembang Web",
+      "company": "CV. Andalas Lintas Data",
+      "location": "Padang, Indonesia",
+      "period": "06/2016 – 08/2018",
+      "bullets": [
+        "Merancang dan mengembangkan Sistem Manajemen Pelanggaran Masyarakat untuk Satuan Polisi Pamong Praja (Satpol PP) Kota Padang menggunakan CodeIgniter.",
+        "Membangun sistem layanan publik terpadu untuk mendukung operasional di tiga kecamatan di Padang, menggunakan Laravel."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "STMIK AMK Jayanusa",
+      "degree": "Sarjana, Sistem Informasi",
+      "location": "Padang, Indonesia",
+      "period": "2017 – 2023"
+    }
+  ]
+}

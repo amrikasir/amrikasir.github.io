@@ -1,0 +1,10 @@
+{
+	"en": {
+		"name": "English",
+		"location": "/en/index.html"
+	},
+	"id": {
+		"name": "Indonesian",
+		"location": "/id/index.html"
+	}
+}
