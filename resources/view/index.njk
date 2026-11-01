@@ -58,6 +58,9 @@ title: "Al Amrikasir — Portfolio"
     .timeline-container {
       position: relative;
     }
+    .pl-8 {
+      padding-left: calc(var(--spacing) * 8);
+    }
     .timeline-container::before {
       content: '';
       position: absolute;
@@ -130,7 +133,7 @@ title: "Al Amrikasir — Portfolio"
     <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-8 grow">
 
       <!-- LEFT COLUMN (30% -> ~4 cols out of 12) -->
-      <aside class="md:col-span-4 flex flex-col gap-6 text-center border-b md:border-b-0 md:border-r border-gray-200 pb-6 md:pb-0 md:pr-6">
+      <aside class="md:col-span-4 flex flex-col gap-6 text-center border-b md:border-b-0 border-gray-200 pb-6 md:pb-0 md:pr-6">
 
         <!-- CONTACT SECTION -->
         <section>
@@ -181,7 +184,7 @@ title: "Al Amrikasir — Portfolio"
         <!-- LANGUAGES SECTION -->
         <section class="w-full">
           <h2 class="section-title-left">• LANGUAGES •</h2>
-          <div class="space-y-3 text-xs text-left max-w-[200px] mx-auto">
+          <div class="space-y-3 text-xs text-left max-w-50 mx-auto">
             {% for lang in resume.languages %}
             <div>
               <div class="flex justify-between font-semibold mb-1">
@@ -199,7 +202,7 @@ title: "Al Amrikasir — Portfolio"
         <!-- INTERESTS SECTION -->
         <section>
           <h2 class="section-title-left">• INTERESTS •</h2>
-          <ul class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-700 font-medium max-w-[200px] mx-auto text-left pl-4">
+          <ul class="grid grid-cols-2 gap-x-2 gap-y-1 text-xs text-gray-700 font-medium max-w-50 mx-auto text-left pl-4">
             {% for interest in resume.interests %}
             <li>{{ interest }}</li>
             {% endfor %}
@@ -209,10 +212,10 @@ title: "Al Amrikasir — Portfolio"
       </aside>
 
       <!-- RIGHT COLUMN (70% -> ~8 cols out of 12) -->
-      <section class="md:col-span-8 flex flex-col gap-6 timeline-container pl-6">
+      <section class="md:col-span-8 flex flex-col gap-6 timeline-container">
 
         <!-- SUMMARY SECTION -->
-        <div class="relative pl-6">
+        <div class="relative pl-8">
           <div class="timeline-node"></div>
           <h2 class="section-title-right mb-2">
             <i class="fa-regular fa-user text-xs"></i> SUMMARY
@@ -223,7 +226,7 @@ title: "Al Amrikasir — Portfolio"
         </div>
 
         <!-- WORK EXPERIENCE SECTION -->
-        <div class="relative pl-6">
+        <div class="relative pl-8">
           <div class="timeline-node"></div>
           <h2 class="section-title-right mb-4">
             <i class="fa-solid fa-briefcase text-xs"></i> WORK EXPERIENCE
@@ -247,7 +250,7 @@ title: "Al Amrikasir — Portfolio"
         </div>
 
         <!-- EDUCATION SECTION -->
-        <div class="relative pl-6">
+        <div class="relative pl-8">
           <div class="timeline-node"></div>
           <h2 class="section-title-right mb-3">
             <i class="fa-solid fa-graduation-cap text-xs"></i> EDUCATION
